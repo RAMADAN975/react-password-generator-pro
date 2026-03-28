@@ -1,10 +1,8 @@
-/* تحويل تدريجي لألوان الخلفية */
 .app-container,
 .card-transition {
   transition: background-color 0.5s ease, color 0.5s ease;
 }
 
-/* تأثير التكبير عند الوقوف على الأزرار */
 .hover-scale {
   transition: transform 0.2s ease, background-color 0.3s ease !important;
 }
@@ -17,7 +15,6 @@
   transform: scale(0.98);
 }
 
-/* أنيميشن لظهور التاريخ */
 @keyframes fadeIn {
   from {
     opacity: 0;
@@ -30,7 +27,6 @@
   }
 }
 
-/* تحسين شكل الـ Range */
 .custom-range::-webkit-slider-thumb {
   transition: transform 0.2s ease;
 }

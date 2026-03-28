@@ -57,7 +57,6 @@ const App = () => {
   }, [length, numberAllowed, charAllowed, passwordGenerator])
 
   return (
-    // أضفت كلاس app-container للتحكم في الانتقال اللوني
     <div className={`app-container ${darkMode ? "bg-dark text-white" : "bg-light text-dark"} min-vh-100`}>
 
       <div className="container py-5">
