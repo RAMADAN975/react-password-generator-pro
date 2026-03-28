@@ -1,4 +1,4 @@
-# 🔐 Password Generator Pro (Level 6)
+# 🔐 Password Generator Pro 
 
 A high-performance, professional password generation utility built with **React** and **Vite**. This project demonstrates advanced React patterns, performance optimization, and modern UI/UX principles.
 
@@ -15,7 +15,7 @@ A high-performance, professional password generation utility built with **React*
 - **Styling**: Bootstrap 5 & Custom CSS3 Transitions.
 - **Build Tool**: Vite (for ultra-fast development and bundling).
 
-## 🧠 Technical Highlights (Level 6)
+## 🧠 Technical Highlights 
 - **DOM Access**: Implemented `useRef` to programmatically select and copy text from the input field.
 - **State Management**: Managed multiple interdependent states (`length`, `numbers`, `symbols`) to drive the core engine.
 - **Clean Code**: Followed modular component structure and strict dependency arrays for all React Hooks.
